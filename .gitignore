@@ -1,0 +1,26 @@
+# 运行时生成的个人数据 / 状态（绝不提交）
+config.json
+state.db
+state.db-*
+state.db.*
+auto_upload.log
+*.log
+backup_manifest.json
+
+# 手机副本清单 / 临时对账文件
+_phone_files*.txt
+phone_zombie_manifest_*.txt
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# PyInstaller 打包产物
+build/
+dist/
+*.spec
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+*.swp
